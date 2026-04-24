@@ -1,0 +1,11 @@
+backend/target
+frontend/node_modules
+frontend/dist
+frontend/.vite
+media/*
+!media/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+.env
+.DS_Store

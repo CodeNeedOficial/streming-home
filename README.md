@@ -19,7 +19,7 @@ streming-home/
 
 - Você cadastra **bibliotecas** (diretórios) apontando para pastas de vídeo.
 - O backend escaneia recursivamente, detecta arquivos `.mp4`, `.mkv`, `.webm`,
-  `.mov`, `.avi` e grava metadados em SQLite.
+  `.mov`, `.avi`, `.rmvb` e grava metadados em SQLite.
 - O frontend lista, busca e toca os vídeos usando `<video controls>` sobre o
   endpoint `/videos/:id/stream`, que suporta **Range Requests** (seek, pause,
   retomada do buffer).

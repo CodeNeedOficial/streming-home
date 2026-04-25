@@ -2,7 +2,7 @@ use std::path::{Path, PathBuf};
 
 use crate::error::{AppError, AppResult};
 
-pub const SUPPORTED_EXTENSIONS: &[&str] = &["mp4", "mkv", "webm", "mov", "avi"];
+pub const SUPPORTED_EXTENSIONS: &[&str] = &["mp4", "mkv", "webm", "mov", "avi", "rmvb"];
 
 pub fn is_supported_video(path: &Path) -> bool {
     match path.extension().and_then(|e| e.to_str()) {
